@@ -1,0 +1,6 @@
+model,overall AUROC,"AUROC, unknown ethnicity","O/E, unknown ethnicity","O/E, known ethnicity"
+Logistic regression,0.887,0.899,1.216,0.945
+XGBoost,0.903,0.91,1.246,0.986
+GRU,0.896,0.906,1.253,0.963
+"XGBoost (+race, insurance)",0.903,0.911,1.07,1.034
+XGBoost (+arrival info),0.903,0.909,1.141,1.01

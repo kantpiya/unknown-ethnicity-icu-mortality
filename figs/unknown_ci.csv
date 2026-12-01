@@ -1,0 +1,66 @@
+section,item,estimate,CI low,CI high
+MIMIC-IV profile,Known ethnicity | mortality %,9.089,8.824,9.361
+MIMIC-IV profile,Known ethnicity | transferred in %,26.312,25.903,26.726
+MIMIC-IV profile,Known ethnicity | marital status also blank %,2.694,2.547,2.849
+MIMIC-IV profile,Known ethnicity | ventilated in first 24 h %,37.211,36.76,37.664
+MIMIC-IV profile,Unknown | mortality %,18.394,17.428,19.4
+MIMIC-IV profile,Unknown | transferred in %,51.755,50.482,53.026
+MIMIC-IV profile,Unknown | marital status also blank %,58.218,56.957,59.468
+MIMIC-IV profile,Unknown | ventilated in first 24 h %,56.801,55.535,58.057
+MIMIC-IV profile,Unable to obtain | mortality %,17.331,15.425,19.419
+MIMIC-IV profile,Unable to obtain | transferred in %,59.318,56.703,61.882
+MIMIC-IV profile,Unable to obtain | marital status also blank %,53.009,50.37,55.632
+MIMIC-IV profile,Unable to obtain | ventilated in first 24 h %,27.701,25.404,30.123
+MIMIC-IV profile,Declined to answer | mortality %,6.4,4.338,9.346
+MIMIC-IV profile,Declined to answer | transferred in %,21.333,17.489,25.76
+MIMIC-IV profile,Declined to answer | marital status also blank %,2.933,1.646,5.176
+MIMIC-IV profile,Declined to answer | ventilated in first 24 h %,50.933,45.89,55.958
+MIMIC-III CareVue,Known ethnicity | mortality %,10.279,9.819,10.759
+MIMIC-III CareVue,Known ethnicity | transferred in %,16.136,15.575,16.714
+MIMIC-III CareVue,Unknown | mortality %,15.999,14.663,17.431
+MIMIC-III CareVue,Unknown | transferred in %,53.229,51.342,55.108
+MIMIC-III CareVue,Unable to obtain | mortality %,14.4,9.307,21.616
+MIMIC-III CareVue,Unable to obtain | transferred in %,73.6,65.252,80.54
+MIMIC-III CareVue,Declined to answer | mortality %,12.5,8.323,18.354
+MIMIC-III CareVue,Declined to answer | transferred in %,22.619,16.946,29.516
+observed/predicted deaths,Logistic regression | unknown,1.216,1.171,1.262
+observed/predicted deaths,Logistic regression | known,0.945,0.921,0.968
+AUROC,Logistic regression | unknown,0.899,0.89,0.907
+AUROC,Logistic regression | overall,0.887,0.883,0.891
+observed/predicted deaths,XGBoost | unknown,1.246,1.199,1.293
+observed/predicted deaths,XGBoost | known,0.986,0.962,1.009
+AUROC,XGBoost | unknown,0.91,0.902,0.918
+AUROC,XGBoost | overall,0.903,0.899,0.907
+observed/predicted deaths,GRU | unknown,1.253,1.206,1.303
+observed/predicted deaths,GRU | known,0.963,0.94,0.988
+AUROC,GRU | unknown,0.906,0.898,0.914
+AUROC,GRU | overall,0.896,0.892,0.9
+observed/predicted deaths,XGBoost (+arrival info) | unknown,1.141,1.099,1.185
+observed/predicted deaths,XGBoost (+arrival info) | known,1.01,0.986,1.037
+AUROC,XGBoost (+arrival info) | unknown,0.909,0.901,0.916
+AUROC,XGBoost (+arrival info) | overall,0.903,0.899,0.907
+observed/predicted deaths,"XGBoost (+race, insurance) | unknown",1.07,1.03,1.111
+observed/predicted deaths,"XGBoost (+race, insurance) | known",1.034,1.009,1.061
+AUROC,"XGBoost (+race, insurance) | unknown",0.911,0.902,0.919
+AUROC,"XGBoost (+race, insurance) | overall",0.903,0.899,0.907
+strata (XGBoost),not transferred | known | mortality %,8.225,7.931,8.529
+strata (XGBoost),not transferred | known | observed/predicted,0.979,0.949,1.008
+strata (XGBoost),not transferred | unknown | mortality %,16.462,15.257,17.742
+strata (XGBoost),not transferred | unknown | observed/predicted,1.191,1.127,1.257
+strata (XGBoost),transferred in | known | mortality %,11.509,10.94,12.103
+strata (XGBoost),transferred in | known | observed/predicted,1.001,0.955,1.043
+strata (XGBoost),transferred in | unknown | mortality %,19.717,18.496,20.998
+strata (XGBoost),transferred in | unknown | observed/predicted,1.289,1.227,1.35
+strata (XGBoost),not ventilated | known | mortality %,7.708,7.4,8.029
+strata (XGBoost),not ventilated | known | observed/predicted,1.005,0.969,1.041
+strata (XGBoost),not ventilated | unknown | mortality %,13.86,12.763,15.035
+strata (XGBoost),not ventilated | unknown | observed/predicted,1.32,1.236,1.404
+strata (XGBoost),ventilated | known | mortality %,11.419,10.94,11.915
+strata (XGBoost),ventilated | known | observed/predicted,0.966,0.933,0.998
+strata (XGBoost),ventilated | unknown | mortality %,22.305,21.001,23.666
+strata (XGBoost),ventilated | unknown | observed/predicted,1.206,1.15,1.261
+"SHAP gap, Unknown vs White (log-odds)",Neurological (GCS),0.444,0.418,0.471
+"SHAP gap, Unknown vs White (log-odds)",Age,-0.097,-0.109,-0.086
+"SHAP gap, Unknown vs White (log-odds)",Measurement intensity,0.06,0.051,0.068
+"SHAP gap, Unknown vs White (log-odds)",Care unit / admission,0.027,0.018,0.037
+"SHAP gap, Unknown vs White (log-odds)",total predicted gap,0.424,0.37,0.474

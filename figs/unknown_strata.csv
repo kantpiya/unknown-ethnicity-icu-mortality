@@ -1,0 +1,9 @@
+stratum,group,n,mortality %,O/E XGBoost
+not transferred,known,32413,8.23,0.98
+not transferred,unknown,3420,16.46,1.19
+transferred in,known,11574,11.51,1.0
+transferred in,unknown,3885,19.72,1.29
+not ventilated,known,27619,7.71,1.01
+not ventilated,unknown,3557,13.86,1.32
+ventilated,known,16368,11.42,0.97
+ventilated,unknown,3748,22.31,1.21

@@ -1,0 +1,5 @@
+,n,mortality %,predicted %,O/E,transferred in %,via ED %,marital status also blank %,ventilated in first 24 h %,ethnicity recorded at another admission %
+Known ethnicity,43987.0,9.09,9.22,0.99,26.31,37.85,2.69,37.21,99.57
+Unknown,5926.0,18.39,14.86,1.24,51.75,27.22,58.22,56.8,41.84
+Unable to obtain,1379.0,17.33,13.52,1.28,59.32,15.59,53.01,27.7,40.21
+Declined to answer,375.0,6.4,7.23,0.88,21.33,22.13,2.93,50.93,48.65

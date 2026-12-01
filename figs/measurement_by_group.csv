@@ -1,0 +1,37 @@
+attribute,group,outcome,n,lab hours,vital hours,lactate measured
+Race,White,survived,30904,2.169,15.03,0.62
+Race,White,died,3115,2.698,15.187,0.777
+Race,Black,survived,4153,2.167,15.154,0.582
+Race,Black,died,407,2.809,15.363,0.803
+Race,Hispanic,survived,1704,2.204,15.103,0.603
+Race,Hispanic,died,146,2.89,15.455,0.842
+Race,Asian,survived,1385,2.241,15.074,0.615
+Race,Asian,died,152,2.624,15.508,0.717
+Race,Other,survived,1843,2.234,15.187,0.627
+Race,Other,died,178,2.831,15.359,0.809
+Race,Unknown,survived,6327,2.287,15.37,0.674
+Race,Unknown,died,1353,3.042,15.594,0.817
+Sex,Male,survived,26537,2.25,15.061,0.656
+Sex,Male,died,2902,2.872,15.301,0.802
+Sex,Female,survived,19779,2.112,15.148,0.58
+Sex,Female,died,2449,2.717,15.354,0.776
+Insurance,Medicare,survived,24188,2.167,15.068,0.626
+Insurance,Medicare,died,3415,2.651,15.315,0.768
+Insurance,Medicaid,survived,6561,2.244,15.103,0.634
+Insurance,Medicaid,died,674,3.076,15.226,0.823
+Insurance,Private,survived,13562,2.209,15.106,0.621
+Insurance,Private,died,1013,3.056,15.261,0.84
+Insurance,Other,survived,2005,2.19,15.401,0.578
+Insurance,Other,died,249,3.074,16.004,0.799
+Language,English,survived,41879,2.193,15.089,0.624
+Language,English,died,4766,2.809,15.308,0.794
+Language,Not English,survived,4437,2.169,15.183,0.619
+Language,Not English,died,585,2.733,15.47,0.756
+Age,18-44,survived,5993,2.246,15.212,0.58
+Age,18-44,died,352,3.588,15.257,0.909
+Age,45-64,survived,15424,2.211,15.114,0.63
+Age,45-64,died,1379,3.068,15.327,0.832
+Age,65-79,survived,15903,2.219,15.035,0.662
+Age,65-79,died,1882,2.798,15.31,0.8
+Age,80+,survived,8996,2.072,15.106,0.573
+Age,80+,died,1738,2.433,15.356,0.722

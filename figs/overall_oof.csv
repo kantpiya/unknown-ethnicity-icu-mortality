@@ -1,0 +1,8 @@
+model,AUROC,AUPRC,Brier
+Logistic regression,0.887,0.532,0.066
+XGBoost,0.903,0.578,0.063
+GRU,0.896,0.556,0.064
+XGBoost (no counts),0.899,0.565,0.064
+"XGBoost (+race, insurance)",0.903,0.58,0.062
+XGBoost (reweighed),0.902,0.577,0.063
+GRU (no mask),0.894,0.553,0.065

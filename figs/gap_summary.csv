@@ -1,0 +1,36 @@
+model,attribute,AUROC_gap,TPR_gap,FPR_gap,OE_min,OE_max
+GRU,Age,0.092,0.054,0.273,1.014,1.032
+GRU,Insurance,0.059,0.054,0.131,0.992,1.16
+GRU,Language,0.017,0.006,0.047,0.964,1.03
+GRU,Race,0.02,0.067,0.066,0.886,1.244
+GRU,Sex,0.017,0.003,0.034,1.018,1.025
+GRU (no mask),Age,0.094,0.042,0.277,1.012,1.051
+GRU (no mask),Insurance,0.059,0.056,0.135,0.988,1.19
+GRU (no mask),Language,0.016,0.01,0.049,0.962,1.038
+GRU (no mask),Race,0.021,0.061,0.056,0.879,1.265
+GRU (no mask),Sex,0.014,0.001,0.032,1.026,1.032
+Logistic regression,Age,0.088,0.083,0.298,0.948,1.013
+Logistic regression,Insurance,0.062,0.056,0.138,0.966,1.156
+Logistic regression,Language,0.016,0.019,0.042,0.957,1.006
+Logistic regression,Race,0.024,0.073,0.072,0.871,1.206
+Logistic regression,Sex,0.018,0.005,0.035,0.999,1.002
+XGBoost,Age,0.088,0.041,0.261,1.006,1.052
+XGBoost,Insurance,0.058,0.055,0.127,1.011,1.136
+XGBoost,Language,0.017,0.025,0.049,0.971,1.049
+XGBoost,Race,0.022,0.055,0.065,0.893,1.237
+XGBoost,Sex,0.013,0.011,0.029,1.036,1.042
+"XGBoost (+race, insurance)",Age,0.091,0.047,0.266,1.014,1.055
+"XGBoost (+race, insurance)",Insurance,0.061,0.071,0.132,1.023,1.102
+"XGBoost (+race, insurance)",Language,0.017,0.021,0.048,0.984,1.05
+"XGBoost (+race, insurance)",Race,0.024,0.102,0.118,0.961,1.061
+"XGBoost (+race, insurance)",Sex,0.012,0.007,0.032,1.04,1.044
+XGBoost (no counts),Age,0.089,0.043,0.264,1.007,1.05
+XGBoost (no counts),Insurance,0.057,0.055,0.128,1.001,1.158
+XGBoost (no counts),Language,0.017,0.031,0.049,0.971,1.046
+XGBoost (no counts),Race,0.022,0.068,0.056,0.899,1.25
+XGBoost (no counts),Sex,0.012,0.014,0.035,1.037,1.038
+XGBoost (reweighed),Age,0.088,0.048,0.272,1.042,1.065
+XGBoost (reweighed),Insurance,0.058,0.061,0.128,1.032,1.168
+XGBoost (reweighed),Language,0.018,0.024,0.053,0.974,1.055
+XGBoost (reweighed),Race,0.023,0.051,0.055,0.905,1.27
+XGBoost (reweighed),Sex,0.013,0.006,0.033,1.043,1.047

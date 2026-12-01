@@ -1,0 +1,9 @@
+# patient-level MIMIC data must never be committed
+cache/
+*.parquet
+*.csv.gz
+Dataset/
+mimic-iv*/
+
+.ipynb_checkpoints/
+__pycache__/

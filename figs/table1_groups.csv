@@ -1,0 +1,19 @@
+attribute,group,n,% of cohort,mortality %,median age
+Race,White,34019,65.8,9.2,68.0
+Race,Black,4560,8.8,8.9,63.0
+Race,Hispanic,1850,3.6,7.9,58.0
+Race,Asian,1537,3.0,9.9,65.0
+Race,Other,2021,3.9,8.8,63.0
+Race,Unknown,7680,14.9,17.6,65.0
+Sex,Male,29439,57.0,9.9,66.0
+Sex,Female,22228,43.0,11.0,68.0
+Insurance,Medicare,27603,53.4,12.4,75.0
+Insurance,Medicaid,7235,14.0,9.3,54.0
+Insurance,Private,14575,28.2,7.0,57.0
+Insurance,Other,2254,4.4,11.0,52.0
+Language,English,46645,90.3,10.2,66.0
+Language,Not English,5022,9.7,11.6,70.0
+Age,18-44,6345,12.3,5.5,34.0
+Age,45-64,16803,32.5,8.2,57.0
+Age,65-79,17785,34.4,10.6,72.0
+Age,80+,10734,20.8,16.2,85.0

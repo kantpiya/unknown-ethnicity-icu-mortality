@@ -1,0 +1,19 @@
+attribute,group,n,ambiguous (any of 3),XGBoost vs GRU disagree,ambiguous among deaths,rank corr XGB-GRU
+Race,White,34019,0.139,0.088,0.176,0.935
+Race,Black,4560,0.142,0.092,0.152,0.925
+Race,Hispanic,1850,0.123,0.073,0.178,0.921
+Race,Asian,1537,0.129,0.086,0.145,0.937
+Race,Other,2021,0.119,0.077,0.14,0.94
+Race,Unknown,7680,0.124,0.075,0.103,0.95
+Sex,Male,29439,0.125,0.078,0.156,0.939
+Sex,Female,22228,0.149,0.094,0.151,0.932
+Insurance,Medicare,27603,0.162,0.102,0.147,0.931
+Insurance,Medicaid,7235,0.128,0.079,0.165,0.928
+Insurance,Private,14575,0.094,0.06,0.178,0.926
+Insurance,Other,2254,0.102,0.064,0.124,0.928
+Language,English,46645,0.134,0.085,0.154,0.937
+Language,Not English,5022,0.151,0.091,0.152,0.935
+Age,18-44,6345,0.078,0.048,0.188,0.898
+Age,45-64,16803,0.117,0.075,0.178,0.928
+Age,65-79,17785,0.136,0.085,0.142,0.937
+Age,80+,10734,0.199,0.122,0.141,0.915

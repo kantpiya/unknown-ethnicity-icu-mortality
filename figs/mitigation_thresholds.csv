@@ -1,0 +1,13 @@
+group,rule,TPR,FPR,flag rate
+White,shared threshold,0.819,0.197,0.254
+White,group threshold,0.838,0.214,0.272
+Black,shared threshold,0.871,0.206,0.265
+Black,group threshold,0.871,0.213,0.271
+Hispanic,shared threshold,0.827,0.161,0.216
+Hispanic,group threshold,0.88,0.19,0.247
+Asian,shared threshold,0.783,0.211,0.264
+Asian,group threshold,0.71,0.142,0.194
+Other,shared threshold,0.879,0.163,0.229
+Other,group threshold,0.879,0.158,0.224
+Unknown,shared threshold,0.876,0.225,0.339
+Unknown,group threshold,0.845,0.184,0.3
